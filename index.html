@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Demonstração educacional de interface de autenticação.">
+  <title>Portal de Demonstração — Acesso</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-mark" aria-hidden="true">D</div>
+    <div>
+      <p class="eyebrow">AMBIENTE DEMONSTRATIVO</p>
+      <h1>Portal de Demonstração</h1>
+    </div>
+  </header>
+
+  <main>
+    <section class="notice" role="note">
+      <strong>SIMULAÇÃO EDUCACIONAL</strong>
+      <p>Esta página é fictícia. Não representa uma instituição real e não coleta, envia ou armazena credenciais.</p>
+    </section>
+
+    <section class="login-card" aria-labelledby="form-title">
+      <div class="card-symbol" aria-hidden="true">↗</div>
+      <h2 id="form-title">Acesso demonstrativo</h2>
+      <p class="muted">Preencha os campos fictícios para visualizar o comportamento da interface.</p>
+
+      <form id="demo-form">
+        <label for="username">Usuário de demonstração</label>
+        <input id="username" name="username" type="text" placeholder="Ex.: usuario.teste" autocomplete="off">
+
+        <label for="password">Senha fictícia</label>
+        <input id="password" name="password" type="password" placeholder="Não use sua senha real" autocomplete="off">
+
+        <button type="submit">Testar interface</button>
+      </form>
+      <p id="feedback" class="feedback" aria-live="polite"></p>
+      <p class="smallprint">Os dados digitados permanecem somente no navegador durante esta demonstração.</p>
+    </section>
+  </main>
+
+  <footer>Projeto demonstrativo independente · Sem vínculo com instituições ou serviços reais</footer>
+</body>
+</html>
